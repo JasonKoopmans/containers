@@ -5,7 +5,7 @@
 # upstream v1.6.1 no longer builds on modern GCC/musl. The `lpass` version tracks
 # the Alpine release (alpine:3.24 ships lpass 1.6.1); bump the base image to move
 # it, and keep ./VERSION in sync with the shipped lpass version.
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.title="lastpass-cli" \
       org.opencontainers.image.description="LastPass command-line interface (lpass)" \
