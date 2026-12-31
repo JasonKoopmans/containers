@@ -5,4 +5,4 @@
 #   mise run ...        # (nothing defined yet)
 [tools]
 trivy = "0.77.0"     # container vulnerability + config + secret scanner
-hadolint = "2.19.0"  # Dockerfile best-practice linter
+hadolint = "2.20.0"  # Dockerfile best-practice linter
